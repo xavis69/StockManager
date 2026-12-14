@@ -4,7 +4,7 @@
 StockManager – Sistema de gestión y control de inventario.
 
 ## Integrantes
-- [Escribir nombres de los integrantes]
+- Joseph Xavier Naranjo Abad
 
 ## Objetivo del sistema
 Desarrollar un sistema informático que permita administrar y controlar los productos de un inventario mediante herramientas de programación, facilitando el registro, consulta, búsqueda, modificación y eliminación de productos, así como el control de existencias y la generación de reportes.
